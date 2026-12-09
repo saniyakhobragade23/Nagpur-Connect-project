@@ -6,3 +6,8 @@ __pycache__/
 .coverage
 htmlcov/
 *.py[cod]
+.env.*
+!.env.example
+node_modules/
+.next/
+*.tsbuildinfo
