@@ -81,3 +81,6 @@ Booking state transitions are enforced server-side and recorded in `booking_stat
 The API persists data in PostgreSQL and uploads validated JPEG/PNG/WebP images to Supabase Storage; it does not use mock database operations. Auth provider callbacks, OTP email, Google OAuth and real customer records require a configured Supabase project. Redis is optional. Realtime uses authenticated, participant-scoped WebSockets; Redis Pub/Sub carries user-specific events across API workers when configured, with a same-process WebSocket fallback otherwise. No whole-database polling is used.
 
 The committed tests cover schema validation, price transparency, role input restrictions and booking state transitions. PostgreSQL search, Supabase Auth/Storage, migrations, distributed Redis delivery and WebSocket behavior require configured external services and are not represented as locally integration-tested.
+
+Frontend:
+[Nagpur--Connect-frontend](https://github.com/saniyakhobragade23/Nagpur--Connect-frontend)
